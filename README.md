@@ -154,6 +154,11 @@ This tool checks the common configuration mistakes. For a hands-on AI-agent / MC
 modelling, tool-permission design, authorisation, prompt-injection exposure), see **Pyralink Innovation Ltd**:
 [pyralink.co.uk](https://pyralink.co.uk).
 
+## Security
+
+To report a security issue in this tool privately, email **Michael O. Adedeji** at
+[mike.ade@pyralink.co.uk](mailto:mike.ade@pyralink.co.uk). See [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 MIT. Copyright (c) 2026 Michael O. Adedeji, Pyralink Innovation Ltd.
